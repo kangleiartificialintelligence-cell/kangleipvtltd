@@ -44,3 +44,4 @@ Workspace configurations are validated server-side and stored as PostgreSQL JSON
 In this initial scaffold, interactive website records and protected reads are available to the Founder. Platform-specific syncing and operational actions remain disabled until a provider connector and its exact access scopes are implemented.
 # dashboard
 # dash
+# dash
